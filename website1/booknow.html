@@ -1,0 +1,103 @@
+ <!DOCTYPE html>
+ <html lang="en">
+ <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+           font-size: 20px;
+           background: linear-gradient(to right,aqua,pink);
+           gap: 10rem;
+           display: flex;
+           justify-content: center;
+
+        }
+        fieldset{
+            background-color: rgb(237, 125, 203);
+            padding:50px 90px;
+        }
+
+        input{
+        }
+
+        td:nth-child(2n){
+            text-align: center;
+        }
+        legend{
+            border: 1.3px solid rgb(155, 151, 151);
+            border-radius: 5px;
+            background-color: pink;
+        }
+        button{
+            background-color: rgb(48, 39, 130);
+            color: white;
+        }
+
+        h3{
+            text-align: center;
+        }
+
+        input{
+            width: 250px;
+            height: 1.4rem;
+
+        }
+
+        td{
+            padding-bottom: 10px;
+        }
+        
+        
+    </style>
+ </head>
+ <body>
+    <div>
+    <h3>Fill The Details</h3>
+    <form>
+        <fieldset>
+            
+            <legend>Personel Deatails</legend>
+            <table>
+                <tr>
+                    <td>Name</td>
+                    <td>:</td>
+                    <td><input type="text" placeholder="Enter the name"></td>
+                </tr>
+  
+                <tr>
+                    <td>Age</td>
+                    <td>:</td>
+                    <td><input type="number" placeholder="Enter the age"></td>
+                </tr>
+
+                <tr>
+                    <td><label>Date of Birth</label></td>
+                    <td>:</td>
+                    <td><input type="date" id="input1">
+                </td>
+
+                <tr>
+                    <td><label>Email</label></td>
+                    <td>:</td>
+                    <td><input type="email" placeholder="Enter the email"></td>
+                </tr>
+
+                <tr>
+                    <td><label>phone number</label></td>
+                    <td>:</td>
+                    <td><input type="tel" placeholder="enter the phone number"></td>
+                </tr>
+
+                <tr>
+                <td><button id="submit">submit</button></td>
+                <td><button>Reset</button></td>
+        
+                </tr>
+                </table>
+        </fieldset>
+      
+               </div> 
+</div>
+</body>
+ </html>
